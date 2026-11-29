@@ -4,6 +4,15 @@
   "achievementFormat": "json",
   "achievementSourcePath": "%LOCALAPPDATA%\\AchievementSync\\metadata\\1567020\\achievements.json",
   "achievementSourceName": "achievements.json",
-  "saves": [],
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\OptionPCOnly.sav",
+      "sourcePath": "%LOCALAPPDATA%\\TheDevilInMe\\Saved\\SaveGames\\OptionPCOnly.sav",
+      "repoPath": "AppID/1567020/save/native-appdata-local/Saved/SaveGames/OptionPCOnly.sav",
+      "size": 21959,
+      "sha256": "79D2C10099582AC372CD8734F1CB7F92C13C7104FAC811A05208A35E91273767"
+    }
+  ],
   "repositoryFolder": "AppID/1567020"
 }
