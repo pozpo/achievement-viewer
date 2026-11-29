@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-roaming-appuserdata",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "Machine Party\\machine_party_customization.save",
+      "sourcePath": "%APPDATA%\\Godot\\app_userdata\\Machine Party\\machine_party_customization.save",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/app_userdata/save/Machine Party/machine_party_customization.save",
+      "size": 118,
+      "sha256": "B81F690082D1D4C5A7AE5A4599CFADDE7777EC756BD0D9AD19926214D3C2D4DF"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-roaming/app_userdata"
+}
