@@ -28,8 +28,8 @@
     "earned_time": 0
   },
   "ACH_008": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1795979735
   },
   "ACH_009": {
     "earned": false,
