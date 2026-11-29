@@ -4,6 +4,15 @@
   "achievementFormat": "json",
   "achievementSourcePath": "%LOCALAPPDATA%\\AchievementSync\\metadata\\1281590\\achievements.json",
   "achievementSourceName": "achievements.json",
-  "saves": [],
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\OptionPCOnly.sav",
+      "sourcePath": "%LOCALAPPDATA%\\HouseOfAshes\\Saved\\SaveGames\\OptionPCOnly.sav",
+      "repoPath": "AppID/1281590/save/native-appdata-local/Saved/SaveGames/OptionPCOnly.sav",
+      "size": 21902,
+      "sha256": "C3815C4BC092D39EC9DB3C2D5B4E618A63B58138A262F3E8F6CFC6D712410837"
+    }
+  ],
   "repositoryFolder": "AppID/1281590"
 }
