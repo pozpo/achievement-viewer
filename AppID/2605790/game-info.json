@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2605790/1bedd47f916b2295079497f392619f4e8d36a710.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2605790/054a841b8087f23a0530ea3df3620476c51cf0b8.jpg",
       "hidden": false,
-      "percent": "15.6",
+      "percent": "15.7",
       "group": "Base Game"
     },
     "A_SLICE_OF_GREATNESS": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2605790/b43f06325a219173e7a7108e039896cea335945f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2605790/054a841b8087f23a0530ea3df3620476c51cf0b8.jpg",
       "hidden": false,
-      "percent": "30.0",
+      "percent": "30.1",
       "group": "Base Game"
     },
     "RECLAIMER_GOLD": {
@@ -153,7 +153,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2605790/df9f6a76c3087d34f735a810c86f35c3946284a1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2605790/054a841b8087f23a0530ea3df3620476c51cf0b8.jpg",
       "hidden": false,
-      "percent": "26.2",
+      "percent": "26.3",
       "group": "Base Game"
     },
     "A_DEPLOYMENT_A_DAY": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2605790/0608a10036a56b227e994d3bf09bb06b9f3f7cb3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2605790/054a841b8087f23a0530ea3df3620476c51cf0b8.jpg",
       "hidden": false,
-      "percent": "13.6",
+      "percent": "13.7",
       "group": "Base Game"
     },
     "RAM_ROD_REALLY_ROCKS": {
@@ -207,7 +207,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2605790/40228ebea69d72ea294697ea0e0894d482acc235.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2605790/054a841b8087f23a0530ea3df3620476c51cf0b8.jpg",
       "hidden": false,
-      "percent": "24.3",
+      "percent": "24.4",
       "group": "Base Game"
     },
     "BALGORATH_ANNIHILATOR": {
@@ -216,7 +216,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2605790/44ca5513ae87079fa946c9a6186913f564e37d60.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2605790/054a841b8087f23a0530ea3df3620476c51cf0b8.jpg",
       "hidden": false,
-      "percent": "7.2",
+      "percent": "7.3",
       "group": "Base Game"
     }
   },

@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/582500/2a589606e63776b2dff71ed04d8ec1f9f65a885b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/582500/bfd2362b5be18813609bcffccf0c80c03e59a563.jpg",
       "hidden": false,
-      "percent": "49.2",
+      "percent": "49.1",
       "group": "Base Game"
     },
     "WATER_PUZZLE_ROAM": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/582500/6025f103c38c704627462cb601ee05330ada7420.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/582500/bfd2362b5be18813609bcffccf0c80c03e59a563.jpg",
       "hidden": false,
-      "percent": "36.4",
+      "percent": "36.3",
       "group": "Base Game"
     },
     "THEATER_PUZZLE_ROAM": {
@@ -135,7 +135,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/582500/215d1d6b7ef5d10e0445c09186948222e1a4a324.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/582500/bfd2362b5be18813609bcffccf0c80c03e59a563.jpg",
       "hidden": false,
-      "percent": "29.2",
+      "percent": "29.1",
       "group": "Base Game"
     },
     "ENDING_STAYED_BEHIND": {
@@ -216,7 +216,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/582500/30f39abea7975d9bf276026f6884b57337faa3e8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/582500/bfd2362b5be18813609bcffccf0c80c03e59a563.jpg",
       "hidden": false,
-      "percent": "45.1",
+      "percent": "45.0",
       "group": "Base Game"
     },
     "PERFECT_PLAY_SPIKE_PUZZLE": {
