@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-roaming-pratfall",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-roaming/Pratfall"
+}
