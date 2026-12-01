@@ -4,6 +4,15 @@
   "achievementFormat": "json",
   "achievementSourcePath": "%LOCALAPPDATA%\\AchievementSync\\metadata\\1895900\\achievements.json",
   "achievementSourceName": "achievements.json",
-  "saves": [],
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\MainSaveSlot_1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\P1348\\Saved\\SaveGames\\MainSaveSlot_1.sav",
+      "repoPath": "AppID/1895900/save/native-appdata-local/Saved/SaveGames/MainSaveSlot_1.sav",
+      "size": 43570,
+      "sha256": "2788D9E1AD1B5C77F5B5884A45F6383466AEB92D908D1FCFB5F67DA1F7BA8C60"
+    }
+  ],
   "repositoryFolder": "AppID/1895900"
 }
