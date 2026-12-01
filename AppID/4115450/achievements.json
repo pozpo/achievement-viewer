@@ -216,8 +216,8 @@
     "earned_time": 0
   },
   "ACH_055": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1796147569
   },
   "ACH_056": {
     "earned": false,
