@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "identity": "native:recomp:b833ed12eb9bd62acbe114a7c67f79929a6a0d7bf88882314a9b28af06c4c72c",
+  "platform": "recomp",
+  "nativeGameId": "LADXHD",
+  "title": "The Legend of Zelda: Link\u0027s Awakening DX HD",
+  "installPath": null,
+  "savePath": null,
+  "sourcePath": "C:\\Games\\Bloodborne",
+  "definitionSourcePath": "C:\\Games\\Bloodborne",
+  "progressSourcePath": "C:\\Games\\Bloodborne",
+  "configuredSourceId": "ced222821c5b44869c1c2c65c63ea1a5",
+  "resolvedSteamAppId": null,
+  "hasCompleteCatalog": false,
+  "definitionsPath": "AppID/_platforms/recomp/LADXHD--b833ed12eb9bd62a/achievement-definitions.json",
+  "progressPath": "AppID/_platforms/recomp/LADXHD--b833ed12eb9bd62a/achievements.json"
+}
