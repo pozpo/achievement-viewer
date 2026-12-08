@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-profilesaves",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "PlayerProfile.sav",
+      "sourcePath": "%LOCALAPPDATA%\\ProjectZeppelin\\Saved\\ProfileSaves\\PlayerProfile.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/ProfileSaves/save/PlayerProfile.sav",
+      "size": 367,
+      "sha256": "88C0EF3BF1D1EB06F7F2E7125AD61A4F5909FC37744254EF89CEEECFCB9A61EC"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/ProfileSaves"
+}
