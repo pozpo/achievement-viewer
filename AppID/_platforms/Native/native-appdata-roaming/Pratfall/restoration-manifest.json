@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-roaming-pratfall",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "save_data\\savegame..meta.sav",
+      "sourcePath": "%APPDATA%\\Pratfall\\save_data\\savegame..meta.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/Pratfall/save/save_data/savegame..meta.sav",
+      "size": 27,
+      "sha256": "8DA6EE670F92C4580B63FBDCAF841F257EBF6B66331BD74D2E682C529C73F8D7"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "save_data\\savegame..sav",
+      "sourcePath": "%APPDATA%\\Pratfall\\save_data\\savegame..sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/Pratfall/save/save_data/savegame..sav",
+      "size": 94,
+      "sha256": "E1A5E1E2E9403BCBFC429C22AE2BFF16E2BF0D71B9913004EC9D389281B67A06"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-roaming/Pratfall"
+}
