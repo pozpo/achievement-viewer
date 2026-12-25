@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "identity": "native:recomp:848480e267a65952a249605961cfc93c2d9bc899a6c92fd64b3efc207708fe23",
+  "platform": "recomp",
+  "nativeGameId": "NPWR05818_00",
+  "title": "Bloodborne",
+  "installPath": "C:\\Games\\Bloodborne\\bbport-windows",
+  "savePath": "C:\\Games\\Bloodborne\\save",
+  "sourcePath": "C:\\Games\\Bloodborne\\save\\last_run.log",
+  "definitionSourcePath": "C:\\Games\\Bloodborne\\game",
+  "progressSourcePath": "C:\\Games\\Bloodborne\\save\\last_run.log",
+  "configuredSourceId": null,
+  "resolvedSteamAppId": null,
+  "hasCompleteCatalog": true,
+  "definitionsPath": "AppID/_platforms/recomp/NPWR0581800--848480e267a65952/achievement-definitions.json",
+  "progressPath": "AppID/_platforms/recomp/NPWR0581800--848480e267a65952/achievements.json"
+}
