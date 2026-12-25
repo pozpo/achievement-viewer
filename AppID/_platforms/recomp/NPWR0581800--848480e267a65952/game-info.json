@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "platform": "recomp",
+  "nativeGameId": "NPWR05818_00",
+  "title": "Bloodborne",
+  "installPath": "C:\\Games\\Bloodborne\\bbport-windows",
+  "savePath": "C:\\Games\\Bloodborne\\save",
+  "resolvedSteamAppId": null,
+  "sourcePath": "C:\\Games\\Bloodborne\\save\\last_run.log",
+  "definitionSourcePath": "C:\\Games\\Bloodborne\\game",
+  "progressSourcePath": "C:\\Games\\Bloodborne\\save\\last_run.log",
+  "configuredSourceId": null,
+  "hasCompleteCatalog": true,
+  "achievementCount": 40
+}
