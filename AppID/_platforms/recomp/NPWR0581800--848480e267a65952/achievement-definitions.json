@@ -1,0 +1,402 @@
+[
+  {
+    "id": "0",
+    "name": "Bloodborne",
+    "description": "All trophies acquired. Hats off!",
+    "iconPath": "artwork/98f10ecbfb713e0d112dfc94.png",
+    "iconGrayPath": "artwork/98f10ecbfb713e0d112dfc94.png",
+    "trophyType": "platinum",
+    "rarityPercent": null,
+    "hidden": false
+  },
+  {
+    "id": "1",
+    "name": "Yharnam Sunrise",
+    "description": "You lived through the hunt, and saw another day.",
+    "iconPath": "artwork/4362c57aaedde65d8d3ef77f.png",
+    "iconGrayPath": "artwork/4362c57aaedde65d8d3ef77f.png",
+    "trophyType": "gold",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "10",
+    "name": "Cainhurst",
+    "description": "Gain entry to Cainhurst, the lost and ruined castle.",
+    "iconPath": "artwork/de37b5406859a6d2f1383431.png",
+    "iconGrayPath": "artwork/de37b5406859a6d2f1383431.png",
+    "trophyType": "silver",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "11",
+    "name": "The Choir",
+    "description": "Gain entry to the realm of the Choir,\nthe high stratum of the Healing Church.",
+    "iconPath": "artwork/fe8317b0ae1ff20b6da57015.png",
+    "iconGrayPath": "artwork/fe8317b0ae1ff20b6da57015.png",
+    "trophyType": "silver",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "12",
+    "name": "The Source of the Dream",
+    "description": "Discover the abandoned old workshop,\nthe source of the Hunter\u0027s Dream.",
+    "iconPath": "artwork/af8b04bb34cc48e5d6ccf6d3.png",
+    "iconGrayPath": "artwork/af8b04bb34cc48e5d6ccf6d3.png",
+    "trophyType": "silver",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "13",
+    "name": "Nightmare Lecture Building",
+    "description": "Gain entry into the Byrgenwerth lecture building,\nthat drifts within the realm of nightmare.",
+    "iconPath": "artwork/beb5d07bbc11e025e7584bad.png",
+    "iconGrayPath": "artwork/beb5d07bbc11e025e7584bad.png",
+    "trophyType": "silver",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "14",
+    "name": "Father Gascoigne",
+    "description": "Defeat the beast that once was Father Gascoigne.",
+    "iconPath": "artwork/e6ad3a04096ce2f9fdea1e42.png",
+    "iconGrayPath": "artwork/e6ad3a04096ce2f9fdea1e42.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "15",
+    "name": "Vicar Amelia",
+    "description": "Defeat the beast that once was Vicar Amelia.",
+    "iconPath": "artwork/965fa68f712fa4c13b55ee1b.png",
+    "iconGrayPath": "artwork/965fa68f712fa4c13b55ee1b.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "16",
+    "name": "Shadow of Yharnam",
+    "description": "Defeat the Shadow of Yharnam.",
+    "iconPath": "artwork/42e8a5dec11430c17ffba761.png",
+    "iconGrayPath": "artwork/42e8a5dec11430c17ffba761.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "17",
+    "name": "Rom, the Vacuous Spider",
+    "description": "Defeat Great One: Rom, the Vacuous Spider.",
+    "iconPath": "artwork/76d4e3abee4158e20a286112.png",
+    "iconGrayPath": "artwork/76d4e3abee4158e20a286112.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "18",
+    "name": "The One Reborn",
+    "description": "Defeat the One Reborn.",
+    "iconPath": "artwork/97ea422080384320c2cd9618.png",
+    "iconGrayPath": "artwork/97ea422080384320c2cd9618.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "19",
+    "name": "Micolash, Host of the Nightmare",
+    "description": "Defeat Micolash, Host of the Nightmare.",
+    "iconPath": "artwork/f88bc244a1281a5f2cc6025c.png",
+    "iconGrayPath": "artwork/f88bc244a1281a5f2cc6025c.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "2",
+    "name": "Honoring Wishes",
+    "description": "Captivated by the Moon Presence,\nyou pledge to watch over the Hunter\u0027s Dream.",
+    "iconPath": "artwork/b1a9c835e9fe06ad67c9827b.png",
+    "iconGrayPath": "artwork/b1a9c835e9fe06ad67c9827b.png",
+    "trophyType": "gold",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "20",
+    "name": "Mergo\u0027s Wet Nurse",
+    "description": "Defeat Great One: Mergo\u0027s Wet Nurse.",
+    "iconPath": "artwork/f6d08d8e0566afce46b03a63.png",
+    "iconGrayPath": "artwork/f6d08d8e0566afce46b03a63.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "21",
+    "name": "Cleric Beast",
+    "description": "Defeat Cleric Beast.",
+    "iconPath": "artwork/fbb380512242c5c9308b3157.png",
+    "iconGrayPath": "artwork/fbb380512242c5c9308b3157.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "22",
+    "name": "Blood-starved Beast",
+    "description": "Defeat Blood-starved Beast.",
+    "iconPath": "artwork/dd8b35ce3706c19c872b72f7.png",
+    "iconGrayPath": "artwork/dd8b35ce3706c19c872b72f7.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "23",
+    "name": "The Witch of Hemwick",
+    "description": "Defeat the Witch of Hemwick.",
+    "iconPath": "artwork/b1c420f66cf184a1e3a95cbd.png",
+    "iconGrayPath": "artwork/b1c420f66cf184a1e3a95cbd.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "24",
+    "name": "Darkbeast Paarl",
+    "description": "Defeat Darkbeast Paarl.",
+    "iconPath": "artwork/7abc1062350d679edcc8104e.png",
+    "iconGrayPath": "artwork/7abc1062350d679edcc8104e.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "25",
+    "name": "Amygdala",
+    "description": "Defeat Great One: Amygdala.",
+    "iconPath": "artwork/3eced96c9a98c5513acbfd6c.png",
+    "iconGrayPath": "artwork/3eced96c9a98c5513acbfd6c.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "26",
+    "name": "Martyr Logarius",
+    "description": "Defeat Martyr Logarius.",
+    "iconPath": "artwork/b5b45375c501b5f766428db9.png",
+    "iconGrayPath": "artwork/b5b45375c501b5f766428db9.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "27",
+    "name": "Celestial Emissary",
+    "description": "Defeat Great One: Celestial Emissary.",
+    "iconPath": "artwork/9b75d396f84c0867992f3db1.png",
+    "iconGrayPath": "artwork/9b75d396f84c0867992f3db1.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "28",
+    "name": "Ebrietas, Daughter of the Cosmos",
+    "description": "Defeat Great One: Ebrietas, Daughter of the Cosmos.",
+    "iconPath": "artwork/4812aa7ee68af7612e7249dc.png",
+    "iconGrayPath": "artwork/4812aa7ee68af7612e7249dc.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "29",
+    "name": "Blood Gem Contact",
+    "description": "Acquire a blood gem that imbues hunter weapons\nwith special strength.",
+    "iconPath": "artwork/61c5d49fb6823c0e4080626e.png",
+    "iconGrayPath": "artwork/61c5d49fb6823c0e4080626e.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": false
+  },
+  {
+    "id": "3",
+    "name": "Childhood\u0027s Beginning",
+    "description": "You became an infant Great One,\nlifting humanity into its next childhood.",
+    "iconPath": "artwork/0d6f9a62c022a5123d5732b1.png",
+    "iconGrayPath": "artwork/0d6f9a62c022a5123d5732b1.png",
+    "trophyType": "gold",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "30",
+    "name": "Rune Contact",
+    "description": "Acquire a Caryll Rune that endows hunters with special strength.",
+    "iconPath": "artwork/1e8946eb9ec82ded48c457e4.png",
+    "iconGrayPath": "artwork/1e8946eb9ec82ded48c457e4.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": false
+  },
+  {
+    "id": "31",
+    "name": "Chalice of Pthumeru",
+    "description": "Acquire the Chalice of Pthumeru that seals the catacombs\nthat form a web deep below Yharnam.",
+    "iconPath": "artwork/0d64d0b5f1fdb8680ea231f4.png",
+    "iconGrayPath": "artwork/0d64d0b5f1fdb8680ea231f4.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": false
+  },
+  {
+    "id": "32",
+    "name": "Chalice of Ailing Loran",
+    "description": "Acquire the Chalice of Ailing Loran that seals\nthe tragic land lost to the sands.",
+    "iconPath": "artwork/65e5760c0804e9b4c5448b72.png",
+    "iconGrayPath": "artwork/65e5760c0804e9b4c5448b72.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "33",
+    "name": "Chalice of Isz",
+    "description": "Acquire the Great Chalice of Isz that seals\nthe home of the cosmic kin.",
+    "iconPath": "artwork/d82a0c8c3f76ea03e52d5b2d.png",
+    "iconGrayPath": "artwork/d82a0c8c3f76ea03e52d5b2d.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "34",
+    "name": "Old Hunter\u0027s Essence",
+    "description": "Acquire all old hunter weapons.",
+    "iconPath": "artwork/fb908a2dbd09f70b2ee0c42a.png",
+    "iconGrayPath": "artwork/fb908a2dbd09f70b2ee0c42a.png",
+    "trophyType": "gold",
+    "rarityPercent": null,
+    "hidden": false
+  },
+  {
+    "id": "35",
+    "name": "Orphan of Kos",
+    "description": "Defeat Great One: Orphan of Kos.",
+    "iconPath": "artwork/3e3170650c84b2112755a7d0.png",
+    "iconGrayPath": "artwork/3e3170650c84b2112755a7d0.png",
+    "trophyType": "silver",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "36",
+    "name": "Ludwig, the Holy Blade",
+    "description": "Defeat the beast that was once Ludwig, the Holy Blade.",
+    "iconPath": "artwork/8b9bb276c2df36e4ea1d4bf8.png",
+    "iconGrayPath": "artwork/8b9bb276c2df36e4ea1d4bf8.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "37",
+    "name": "Lady Maria of the Astral Clocktower",
+    "description": "Defeat Lady Maria of the Astral Clocktower.",
+    "iconPath": "artwork/8517d7de16dc956dbdf39e0f.png",
+    "iconGrayPath": "artwork/8517d7de16dc956dbdf39e0f.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "38",
+    "name": "Living Failures",
+    "description": "Defeat the failed attempts to become Great Ones.",
+    "iconPath": "artwork/19f90eefe26c3bc04688ceb7.png",
+    "iconGrayPath": "artwork/19f90eefe26c3bc04688ceb7.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "39",
+    "name": "Laurence, the First Vicar",
+    "description": "Defeat the beast that was once Laurence, the First Vicar.",
+    "iconPath": "artwork/64c5d91e8fcc188e3b55556a.png",
+    "iconGrayPath": "artwork/64c5d91e8fcc188e3b55556a.png",
+    "trophyType": "bronze",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "4",
+    "name": "Yharnam, Pthumerian Queen",
+    "description": "Defeat Yharnam, Blood Queen of the Old Labyrinth.",
+    "iconPath": "artwork/f420e435524459a305be910e.png",
+    "iconGrayPath": "artwork/f420e435524459a305be910e.png",
+    "trophyType": "gold",
+    "rarityPercent": null,
+    "hidden": true
+  },
+  {
+    "id": "5",
+    "name": "Hunter\u0027s Essence",
+    "description": "Acquire all hunter weapons.",
+    "iconPath": "artwork/e9449aee6c0dcaf697ec4d12.png",
+    "iconGrayPath": "artwork/e9449aee6c0dcaf697ec4d12.png",
+    "trophyType": "gold",
+    "rarityPercent": null,
+    "hidden": false
+  },
+  {
+    "id": "6",
+    "name": "Hunter\u0027s Craft",
+    "description": "Acquire all special hunter tools.",
+    "iconPath": "artwork/c40fd1f7a30ca0a7e589840a.png",
+    "iconGrayPath": "artwork/c40fd1f7a30ca0a7e589840a.png",
+    "trophyType": "gold",
+    "rarityPercent": null,
+    "hidden": false
+  },
+  {
+    "id": "7",
+    "name": "Weapon Master",
+    "description": "Acquire a weapon of the highest level.",
+    "iconPath": "artwork/6273ba3fd4040fc78d803703.png",
+    "iconGrayPath": "artwork/6273ba3fd4040fc78d803703.png",
+    "trophyType": "silver",
+    "rarityPercent": null,
+    "hidden": false
+  },
+  {
+    "id": "8",
+    "name": "Blood Gem Master",
+    "description": "Acquire an extremely precious blood gem.",
+    "iconPath": "artwork/c35cfc5264e67e7e7ddc0d2f.png",
+    "iconGrayPath": "artwork/c35cfc5264e67e7e7ddc0d2f.png",
+    "trophyType": "silver",
+    "rarityPercent": null,
+    "hidden": false
+  },
+  {
+    "id": "9",
+    "name": "Rune Master",
+    "description": "Acquire an extremely precious Caryll Rune.",
+    "iconPath": "artwork/da6af77aec20f5a776f39f0b.png",
+    "iconGrayPath": "artwork/da6af77aec20f5a776f39f0b.png",
+    "trophyType": "silver",
+    "rarityPercent": null,
+    "hidden": false
+  }
+]
