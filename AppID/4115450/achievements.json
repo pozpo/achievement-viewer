@@ -32,8 +32,8 @@
     "earned_time": 1795979735
   },
   "ACH_009": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1798824781
   },
   "ACH_010": {
     "earned": false,
@@ -84,12 +84,12 @@
     "earned_time": 1795722900
   },
   "ACH_022": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1798824365
   },
   "ACH_023": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1798828178
   },
   "ACH_024": {
     "earned": false,
@@ -116,12 +116,12 @@
     "earned_time": 0
   },
   "ACH_030": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1798816051
   },
   "ACH_031": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1798814490
   },
   "ACH_032": {
     "earned": false,
@@ -156,8 +156,8 @@
     "earned_time": 0
   },
   "ACH_040": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1798822936
   },
   "ACH_041": {
     "earned": false,
@@ -188,8 +188,8 @@
     "earned_time": 0
   },
   "ACH_048": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1798822008
   },
   "ACH_049": {
     "earned": true,
